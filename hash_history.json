@@ -1,0 +1,20 @@
+[
+  {
+    "input": "alireza",
+    "hashes": {
+      "Custom Hash V1 (8-char)": "103ebe38",
+      "Custom Hash V2 (for table size 1000)": 184,
+      "MD5 (16-char)": "1a6c7b48041dd5e6",
+      "SHA-256 (first 16 chars)": "9989adf46bed80d4"
+    }
+  },
+  {
+    "input": "mohsen",
+    "hashes": {
+      "Custom Hash V1 (8-char)": "023aaae0",
+      "Custom Hash V2 (for table size 1000)": 310,
+      "MD5 (16-char)": "80393af8b3d99736",
+      "SHA-256 (first 16 chars)": "571ae3370f84d2c6"
+    }
+  }
+]
